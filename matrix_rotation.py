@@ -6,7 +6,6 @@ matrix = [
 
 N = len(matrix)
 
-# Step 1: Transpose the matrix.
 i = 0
 
 while i < N:
@@ -18,7 +17,6 @@ while i < N:
 
     i += 1
 
-# Step 2: Reverse each row in place.
 i = 0
 
 while i < N:
@@ -34,4 +32,4 @@ while i < N:
 
 # Display the rotated matrix.
 for row in matrix:
-    print(row)v
+    print(row)
